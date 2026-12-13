@@ -1,0 +1,26 @@
+# Build products and local previews
+/target/
+/dist/
+/checks/
+/bench-profile/
+*.exe
+*.pdb
+*.bmp
+*.zip
+*.log
+*.dmp
+/selftest.txt
+/fixture.txt
+/check-error.txt
+/bench.txt
+# Runtime state and credentials are never source files
+*.ini
+*.rust-new
+*.bak
+node-traffic*
+.env*
+*.pem
+*.key
+*.pfx
+/.vscode/
+/.idea/

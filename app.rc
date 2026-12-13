@@ -1,0 +1,27 @@
+#pragma code_page(65001)
+1 ICON "dragon.ico"
+1 24 "app.manifest"
+1 VERSIONINFO
+FILEVERSION 4,1,0,0
+PRODUCTVERSION 4,1,0,0
+FILEOS 0x40004
+FILETYPE 0x1
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "080404B0"
+  BEGIN
+   VALUE "FileDescription", "好能吃的大肥龙 · Rust 4.1.0\0"
+   VALUE "LegalCopyright", "Copyright (c) 2026 HungryDragon contributors\0"
+   VALUE "Comments", "免费软件 · 原版和改版均禁止商用 · GitHub 搜索 HungryDragon 好能吃的大肥龙\0"
+   VALUE "FileVersion", "4.1.0\0"
+   VALUE "ProductName", "好能吃的大肥龙\0"
+   VALUE "ProductVersion", "4.1.0\0"
+   VALUE "OriginalFilename", "Qingzhou.exe\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x804, 1200
+ END
+END

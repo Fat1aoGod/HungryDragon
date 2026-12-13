@@ -1,0 +1,15 @@
+[package]
+name = "Qingzhou"
+version = "4.1.0"
+edition = "2021"
+publish = false
+license-file = "LICENSE"
+description = "Windows 任务栏内存工具 · 免费非商业使用"
+build = "build.rs"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
+opt-level = "s"
